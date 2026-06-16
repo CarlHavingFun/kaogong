@@ -1,0 +1,4 @@
+interface:
+  display_name: "考公备考"
+  short_description: "国考省考行测申论复盘模考与苏州工业园区报名节点提醒"
+  default_prompt: "Use $kaogong-exam-prep to 追踪苏州工业园区报名公告，并生成时间点提醒清单。"
